@@ -1,0 +1,22 @@
+.app-container {
+  width: 800px;
+  margin: 0 auto;
+  padding: 100px 0;
+  text-align: center;
+  background-color: #441212;
+  border-radius: 30px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+h1 {
+  color: tomato;
+  margin-bottom: 20px;
+  line-height: 45px;
+}
+
+body {
+  background-image: url(assets/fundo.jpg);
+}
